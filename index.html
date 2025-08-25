@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Marketplace Dentistry: Your source for dental implants, cosmetic dentistry and family dentistry serving Vaughan, Maple and Richmond Hill">
+    <title>Marketplace Dentistry | Dental Implants Vaughan | Cosmetic Dentistry</title>
+    <style>
+        :root {
+            --primary: #ffffff;  /* White as primary */
+            --secondary: #f8f9fa; /* Light gray */
+            --accent: #00b4d8;   /* Teal accent */
+            --text: #333333;     /* Dark text */
+            --header-bg: #ffffff; /* White header */
+            --footer-bg: #f8f9fa; /* Light gray footer */
+        }
+        body {
+            font-family: 'Roboto', sans-serif;
+            line-height: 1.6;
+            color: var(--text);
+            margin: 0;
+            padding: 0;
+            background-color: var(--primary);
+        }
+        header {
+            background: var(--header-bg);
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            border-bottom: 1px solid #e0e0e0;
+        }
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo {
+            font-weight: 700;
+            font-size: 1.5rem;
+            color: var(--text);
+        }
+        .logo span {
+            color: var(--accent);
+        }
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+        nav a {
+            color: var(--text);
+            text-decoration: none;
+            font-weight: 500;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+            letter-spacing: 1px;
+            transition: color 0.3s ease;
+        }
+        nav a:hover {
+            color: var(--accent);
+        }
+        .hero {
+            background: linear-gradient(rgba(255,255,255,0.9), rgba(255,255,255,0.9)), url('https://marketplacedentistry.ca/wp-content/uploads/2022/12/Depositphotos_67866333_S-min.jpg');
+            background-size: cover;
+            background-position: center;
+            color: var(--text);
+            padding: 6rem 0;
+            text-align: center;
+            border-bottom: 1px solid #e0e0e0;
+        }
+        .hero h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+        .btn {
+            display: inline-block;
+            background: var(--accent);
+            color: var(--primary);
+            padding: 1rem 2rem;
+            border-radius: 4px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 2rem;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-size: 0.9rem;
+        }
+        .btn:hover {
+            background: #0096c7;
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0,180,216,0.3);
+        }
+        section {
+            padding: 4rem 0;
+            background-color: var(--primary);
+        }
+        h2 {
+            font-size: 2rem;
+            margin-bottom: 2rem;
+            text-align: center;
+            position: relative;
+            color: var(--text);
+        }
+        h2:after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 3px;
+            background-color: var(--accent);
+        }
+        .about-img {
+            display: block;
+            width: 100%;
+            max-width: 1000px;
+            margin: 0 auto 3rem;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            border-radius: 8px;
+            border: 1px solid #e0e0e0;
+        }
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        .service-card {
+            background: var(--primary);
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: all 0.3s ease;
+            border-top: 4px solid var(--accent);
+            text-align: center;
+            border: 1px solid #e0e0e0;
+        }
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+        }
+        .service-card h3 {
+            color: var(--text);
+            margin-bottom: 1rem;
+        }
+        .service-card i {
+            font-size: 2.5rem;
+            color: var(--accent);
+            margin-bottom: 1rem;
+            display: block;
+        }
+        .contact-block {
+            background: var(--secondary);
+            padding: 3rem;
+            border-radius: 8px;
+            margin: 2rem 0;
+            border: 1px solid #e0e0e0;
+        }
+        .contact-info {
+            margin: 1.5rem 0;
+            font-size: 1.1rem;
+        }
+        .contact-info p {
+            margin-bottom: 0.8rem;
+        }
+        .map {
+            height: 400px;
+            margin: 2rem 0;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            border: 1px solid #e0e0e0;
+        }
+        footer {
+            background: var(--footer-bg);
+            color: var(--text);
+            padding: 3rem 0 1rem;
+            border-top: 1px solid #e0e0e0;
+        }
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+        .footer-section h3 {
+            color: var(--accent);
+            margin-bottom: 1.5rem;
+            font-size: 1.2rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .footer-section p {
+            margin-bottom: 0.8rem;
+        }
+        .copyright {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid #e0e0e0;
+            font-size: 0.9rem;
+        }
+        @media (max-width: 768px) {
+            .header-container {
+                flex-direction: column;
+                text-align: center;
+            }
+            nav ul {
+                margin-top: 1.5rem;
+                gap: 1rem;
+            }
+            .hero {
+                padding: 4rem 0;
+            }
+            .hero h2 {
+                font-size: 2rem;
+            }
+            section {
+                padding: 3rem 0;
+            }
+        }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container header-container">
+            <div class="logo">Marketplace <span>Dentistry</span></div>
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="container">
+            <h2>Quality Dental Care in Vaughan</h2>
+            <p>Your source for implants, cosmetic dentistry and family dentistry serving Thornhill, Vaughan, Maple and Richmond Hill</p>
+            <a href="tel:+16478467201" class="btn">Book an Appointment</a>
+        </div>
+    </section>
+
+    <section class="container">
+<h1>Ceramic Dental Implants: A Modern Solution for Natural and Lasting Smiles</h1>
+
+    <p>
+      In recent years, dental implant technology has evolved significantly, offering patients more choices when it comes to tooth replacement options. Among these innovations, <a href="https://marketplacedentistry.ca/dental-implants/">ceramic dental implants</a> have gained attention as a metal-free alternative to traditional titanium implants. They are designed not only to restore functionality and aesthetics but also to meet the growing demand for holistic and biocompatible dental treatments. For patients who value both oral health and overall wellness, ceramic implants represent a groundbreaking advancement in dentistry.
+    </p>
+        <img src="https://marketplacedentistry.ca/wp-content/uploads/2022/12/Depositphotos_67866333_S-min.jpg" alt="Modern dental office" class="about-img">
+        <div style="text-align: center; max-width: 800px; margin: 0 auto 3rem;">
+             </div>
+<h2>What Are Ceramic Dental Implants?</h2>
+    <p>
+      Ceramic dental implants are made from zirconia, a strong and durable ceramic material known for its natural white color. Unlike titanium implants, which are metallic, ceramic implants blend seamlessly with natural teeth and gums. This makes them particularly appealing for patients with thin or receding gum tissue, as there is no risk of a grayish shadow appearing at the gum line. Zirconia implants are also highly biocompatible, meaning the body readily accepts them without adverse reactions, reducing the likelihood of allergic responses or sensitivities.
+    </p>
+
+    <h2>Why Choose Ceramic Over Titanium?</h2>
+    <p>
+      Titanium has been the standard material for dental implants for decades, but not all patients are comfortable with the idea of having metal in their bodies. Some individuals experience sensitivities, while others simply prefer a holistic, metal-free solution. Ceramic implants offer the same level of strength and stability as titanium, but with added benefits such as improved aesthetics, resistance to corrosion, and hypoallergenic properties. For patients seeking a natural approach to oral restoration, ceramic implants are often the preferred choice.
+    </p>
+
+    <h2>Benefits of Ceramic Dental Implants</h2>
+    <p>
+      One of the biggest advantages of ceramic implants is their natural look. Because they are tooth-colored, they provide a highly aesthetic outcome, even in visible areas of the mouth. Additionally, zirconia is non-conductive and does not attract plaque buildup as easily as metal, making it easier to maintain excellent oral hygiene. Ceramic implants also support healthy gum tissue attachment and reduce the risk of inflammation. For patients who prioritize long-term health, they provide a safe and sustainable option that can last for many years with proper care.
+    </p>
+
+    <h2>Durability and Strength</h2>
+    <p>
+      Many patients wonder whether ceramic implants are as strong as titanium. The answer is yes. Modern zirconia implants are designed with exceptional durability and fracture resistance, allowing them to withstand the daily forces of chewing and biting. While titanium remains slightly more flexible under extreme pressure, ceramic implants have advanced significantly in recent years, making them equally capable of delivering long-lasting results. When placed and maintained properly, ceramic implants can last decades, offering patients peace of mind and a permanent solution.
+    </p>
+
+    <h2>The Placement Process</h2>
+    <p>
+      The process of getting ceramic dental implants is similar to that of titanium implants. It begins with a thorough consultation and imaging to determine bone density and overall oral health. Once the treatment plan is finalized, the implant is surgically placed into the jawbone. Over the next few months, the bone fuses with the zirconia implant in a process called osseointegration. After successful integration, a custom crown is attached to restore full function and aesthetics. The procedure is performed with precision and care, ensuring both comfort and long-term success.
+    </p>
+
+    <h2>Are You a Candidate for Ceramic Implants?</h2>
+    <p>
+      Not everyone is an immediate candidate for ceramic implants, but many patients qualify. Ideal candidates are individuals with missing teeth, healthy gums, and sufficient jawbone density. Those with gum disease, significant bone loss, or medical conditions such as uncontrolled diabetes may require additional treatment before implant placement. In some cases, bone grafting may be necessary to create a strong foundation. Patients who value metal-free, biocompatible solutions often find ceramic implants particularly appealing.
+    </p>
+
+    <h2>Comparing Ceramic and Titanium Implants</h2>
+    <p>
+      While both ceramic and titanium implants are excellent solutions, the choice ultimately depends on personal preference and individual needs. Titanium has a proven track record of decades of success, while ceramic is a newer but rapidly growing alternative. Patients who prioritize aesthetics and want to avoid any chance of metal sensitivity often choose ceramic. On the other hand, titanium may be recommended for patients who require more complex treatment options. A skilled implant dentist can help weigh the pros and cons to determine the best option for each case.
+    </p>
+
+    <h2>How Much Do Ceramic Implants Cost?</h2>
+    <p>
+      The cost of ceramic dental implants is typically higher than titanium due to the specialized material and technology involved. Factors such as the number of implants, the need for bone grafting, and the complexity of the procedure all influence pricing. While the upfront investment may be greater, patients often find that the long-term health benefits, natural appearance, and durability of ceramic implants make them well worth the cost. Many dental clinics offer flexible financing plans to make treatment more accessible.
+    </p>
+
+    <h2>Maintenance and Care</h2>
+    <p>
+      Caring for ceramic implants is very similar to caring for natural teeth. Patients should brush and floss regularly, attend professional cleanings, and avoid habits such as smoking that can compromise implant health. Ceramic implants are resistant to staining and corrosion, which means they maintain their natural appearance for many years. With proper oral hygiene, patients can expect their implants to remain strong and functional for decades, making them a long-term investment in oral health.
+    </p>
+
+    <h2>Holistic Dentistry and Ceramic Implants</h2>
+    <p>
+      As more people seek holistic approaches to healthcare, ceramic dental implants align with this philosophy by offering a metal-free, biocompatible solution. They minimize the risk of allergic reactions, reduce inflammation, and promote overall wellness. For patients who are committed to natural living, ceramic implants provide peace of mind knowing that their dental restoration supports both oral health and general well-being. This makes them a highly attractive option in today’s dentistry.
+    </p>
+
+    <h2>Patient Satisfaction with Ceramic Implants</h2>
+    <p>
+      Studies and patient testimonials consistently show high satisfaction rates with ceramic implants. Many individuals appreciate the natural look and feel of their new teeth, while others value the health benefits of a non-metal solution. Patients often report improvements not only in their ability to eat and speak but also in their self-confidence and quality of life. This growing demand has encouraged more dental professionals to adopt ceramic implant technology in their practices.
+    </p>
+
+    <h2>Conclusion</h2>
+    <p>
+      Ceramic dental implants have transformed the way patients approach tooth replacement, providing a safe, natural-looking, and long-lasting solution. With their biocompatibility, durability, and superior aesthetics, they offer significant advantages for those seeking a holistic alternative to traditional titanium implants. For individuals who prioritize both health and beauty, ceramic implants represent one of the most innovative advancements in modern dentistry. With proper placement and care, they can restore not only your smile but also your confidence and overall well-being for years to come.
+    </p>
+    </section>
+
+    <section id="services" class="container">
+        <h2>Our Dental Services</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <i class="fas fa-tooth"></i>
+                <h3>Ceramic Dental Implants</h3>
+                <p>Metal-free, biocompatible ceramic implants that look and feel like natural teeth.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-teeth"></i>
+                <h3>Cosmetic Dentistry</h3>
+                <p>Transform your smile with veneers, whitening, and other cosmetic treatments.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-toothbrush"></i>
+                <h3>Family Dentistry</h3>
+                <p>Comprehensive dental care for patients of all ages, from children to seniors.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-teeth-open"></i>
+                <h3>Dental Implants</h3>
+                <p>Permanent tooth replacement solutions that restore function and aesthetics.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-x-ray"></i>
+                <h3>Preventive Care</h3>
+                <p>Regular checkups and cleanings to maintain optimal oral health.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-teeth"></i>
+                <h3>Emergency Dental</h3>
+                <p>Prompt care for dental emergencies and urgent treatments.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="container">
+        <h2>Contact Our Dental Office</h2>
+        <div class="contact-block">
+            <p style="text-align: center; max-width: 700px; margin: 0 auto 2rem; color: var(--text);">We welcome new patients and offer flexible appointment times to accommodate your schedule. Contact us today to book your consultation.</p>
+            <div class="contact-info" style="text-align: center;">
+                <p><strong>Phone:</strong> +1 647-846-7201</p>
+                <p><strong>Email:</strong> info@marketplacedentistry.ca</p>
+                <p><strong>Address:</strong> 9360 Bathurst St. Unit #103, Vaughan ON L6A 4N9</p>
+            </div>
+            <div style="text-align: center; margin-top: 2rem;">
+                <a href="tel:+16478467201" class="btn">Call Now</a>
+            </div>
+        </div>
+        <div class="map">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2877.296907929417!2d-79.4625085238128!3d43.849674371093464!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x882b2be5edc073ff%3A0x1fbb9c997b92b5c0!2s9360%20Bathurst%20St%20%23103%2C%20Maple%2C%20ON%20L6A%204N9%2C%20Canada!5e0!3m2!1sen!2s!4v1735370933053!5m2!1sen!2s" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>About Us</h3>
+                    <p>Marketplace Dentistry provides high-quality dental care with a focus on patient comfort and satisfaction.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Service Areas</h3>
+                    <p>Vaughan</p>
+                    <p>Maple</p>
+                    <p>Thornhill</p>
+                    <p>Richmond Hill</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Office Hours</h3>
+                    <p>Mon-Fri: 9am - 7pm</p>
+                    <p>Sat: 9am - 3pm</p>
+                    <p>Sun: Emergency Only</p>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2023 Marketplace Dentistry. All rights reserved.
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
